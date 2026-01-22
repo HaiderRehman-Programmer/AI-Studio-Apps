@@ -1,0 +1,7 @@
+{
+  "name": "AceMind Study Companion",
+  "description": "A high-performance study assistant that filters your notes, extracts core concepts with examples, and provides personalized exam-ready explanations using Gemini AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
